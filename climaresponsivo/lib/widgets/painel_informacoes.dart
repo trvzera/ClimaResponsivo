@@ -13,7 +13,7 @@ class PainelInformacoes extends StatelessWidget {
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
             const Text(
-              'Resumo do pedido',
+              'Informações das Cidades',
               style: TextStyle(
                 fontSize: 22,
                 fontWeight: FontWeight.bold,
@@ -21,16 +21,22 @@ class PainelInformacoes extends StatelessWidget {
             ),
             const SizedBox(height: 10),
             const ListTile(
-              leading: Icon(Icons.cloud),
+              leading: Icon(Icons.sunny),
               title: Text('Belo Horizonte'),
               subtitle: Text('Umidade: 65%'),
               trailing: Text('Vento: 12 km/h'),
             ),
             const ListTile(
-              leading: Icon(Icons.shopping_cart),
+              leading: Icon(Icons.cloud),
               title: Text('São Paulo'),
               subtitle: Text('Umidade: 55%'),
               trailing: Text('Vento: 15 km/h'),
+            ),
+            const ListTile(
+              leading: Icon(Icons.thunderstorm),
+              title: Text('Curitiba'),
+              subtitle: Text('Umidade: 80%'),
+              trailing: Text('Vento: 20 km/h'),
             ),
             const Divider(),
             const Text(
@@ -42,11 +48,6 @@ class PainelInformacoes extends StatelessWidget {
               ),
             ),
             const SizedBox(height: 16),
-            FilledButton.icon(
-              onPressed: () {},
-              icon: const Icon(Icons.payment),
-              label: const Text('Finalizar compra'),
-            ),
           ],
         ),
       ),

@@ -60,27 +60,7 @@ class TelaResponsiva extends StatelessWidget {
                 ),
                 Text('Largura atual: ${larguraTela.toStringAsFixed(0)} px'),
                 const SizedBox(height: 20),
-                AspectRatio(
-                  aspectRatio: celular ? 16 / 9 : 16 / 5,
-                  child: Container(
-                    decoration: BoxDecoration(
-                      color: Colors.indigo,
-                      borderRadius: BorderRadius.circular(24),
-                    ),
-                    child: const Center(
-                      child: FittedBox(
-                        child: Text(
-                          'Confira as condições do tempo em diversas cidades.',
-                          style: TextStyle(
-                            color: Colors.white,
-                            fontSize: 42,
-                            fontWeight: FontWeight.bold,
-                          ),
-                        ),
-                      ),
-                    ),
-                  ),
-                ),
+                const PainelInformacoes(),
                 const SizedBox(height: 20),
                 const Text(
                   'Cidades',
@@ -113,22 +93,17 @@ class TelaResponsiva extends StatelessWidget {
                         ),
                       ),
                       const SizedBox(width: 20),
-                      const Expanded(
-                        flex: 1,
-                        child: PainelInformacoes(),
-                      ),
                     ],
                   )
                 else
                   Column(
                     children: [
-                      AreaProdutos(
-                        produtos: produtos,
+                      AreaCidades(
+                        cidades: cidades,
                         colunas: colunas,
                         alturaCard: alturaCard,
                       ),
                       const SizedBox(height: 20),
-                      const ResumoPedido(),
                     ],
                   ),
               ],
